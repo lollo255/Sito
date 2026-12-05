@@ -1,67 +1,52 @@
 {
   "edizioni": [
     {
-      "data": "2026-11-30",
+      "data": "2026-12-05",
       "notizie": [
         {
-          "categoria": "Ambiente",
-          "titolo": "Un nuovo progetto riporta alberi e biodiversità in un’area urbana",
-          "testo": "Testo dimostrativo: sostituiscilo con una buona notizia verificata e una breve spiegazione di ciò che è accaduto.",
-          "fonte": { "nome": "Fonte della notizia", "url": "https://example.com" }
+          "categoria": "Diplomazia",
+          "titolo": "Ucraina, raggiunta una tregua locale per riparare la centrale nucleare di Zaporizhzhia",
+          "testo": "Il 5 dicembre è entrata in vigore una nuova tregua locale, mediata dall'Agenzia internazionale per l'energia atomica (AIEA). L'accordo permette alle squadre tecniche di iniziare i lavori per ripristinare una linea elettrica esterna della centrale di Zaporizhzhia, rimasta senza alimentazione esterna dal 25 novembre. Un'équipe dell'AIEA seguirà gli interventi per verificarne lo svolgimento. È un passo importante per ridurre i rischi legati alla sicurezza nucleare durante la guerra.",
+          "fonte": {
+            "nome": "Ukrinform – AIEA",
+            "url": "https://www.ukrinform.net/rubric-economy/4191985-ceasefire-in-effect-near-znpp-to-allow-repairs-to-external-power-line-iaea.html"
+          }
         },
         {
-          "categoria": "Scienza",
-          "titolo": "La ricerca apre una strada promettente per la salute",
-          "testo": "Un riassunto semplice, accurato e leggibile in poche righe. Mantieni sempre il link alla fonte originale.",
-          "fonte": { "nome": "Fonte della notizia", "url": "https://example.com" }
-        },
-        {
-          "categoria": "Comunità",
-          "titolo": "Una rete di volontari trasforma un’idea in aiuto concreto",
-          "testo": "Racconta chi ha beneficiato dell’iniziativa e perché questa notizia merita di essere condivisa.",
-          "fonte": { "nome": "Fonte della notizia", "url": "https://example.com" }
-        },
-        {
-          "categoria": "Istruzione",
-          "titolo": "Più opportunità di apprendimento arrivano dove servono",
-          "testo": "Inserisci qui il contesto essenziale e il risultato positivo, senza perdere precisione.",
-          "fonte": { "nome": "Fonte della notizia", "url": "https://example.com" }
-        },
-        {
-          "categoria": "Natura",
-          "titolo": "Una specie torna a farsi vedere nel suo habitat",
-          "testo": "Le buone notizie ambientali funzionano al meglio quando spiegano anche cosa ha reso possibile il cambiamento.",
-          "fonte": { "nome": "Fonte della notizia", "url": "https://example.com" }
+          "categoria": "Democrazia",
+          "titolo": "Il Gambia al voto per eleggere il proprio presidente",
+          "testo": "Il 5 dicembre i cittadini del Gambia sono stati chiamati alle urne per le elezioni presidenziali. Il presidente uscente Adama Barrow punta a ottenere un terzo mandato, mentre tra i temi centrali della campagna elettorale figurano il costo della vita, la disoccupazione e l'approvvigionamento elettrico. Le elezioni rappresentano un momento importante per il futuro politico del Paese dell'Africa occidentale.",
+          "fonte": {
+            "nome": "Reuters – Internazionale",
+            "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/05/incumbent-barrow-seeks-third-term-as-gambia-votes-for-president"
+          }
         },
         {
           "categoria": "Cultura",
-          "titolo": "Un progetto rende la cultura più accessibile a tutti",
-          "testo": "Una sintesi che inviti a leggere la fonte, senza sostituirla né fare promesse troppo grandi.",
-          "fonte": { "nome": "Fonte della notizia", "url": "https://example.com" }
-        },
-        {
-          "categoria": "Innovazione",
-          "titolo": "Una soluzione semplice migliora la vita quotidiana",
-          "testo": "Descrivi l’innovazione, le persone coinvolte e l’impatto concreto osservato finora.",
-          "fonte": { "nome": "Fonte della notizia", "url": "https://example.com" }
-        },
-        {
-          "categoria": "Mondo",
-          "titolo": "Collaborare oltre i confini produce un risultato incoraggiante",
-          "testo": "Dai priorità a fonti attendibili e a un linguaggio sobrio: anche le notizie belle meritano rigore.",
-          "fonte": { "nome": "Fonte della notizia", "url": "https://example.com" }
-        },
-        {
-          "categoria": "Salute",
-          "titolo": "Un’iniziativa locale rende la prevenzione più vicina",
-          "testo": "Con poche parole puoi spiegare il valore umano della notizia e indicare dove approfondire.",
-          "fonte": { "nome": "Fonte della notizia", "url": "https://example.com" }
+          "titolo": "Stoccolma si trasforma in una galleria d'arte luminosa per la settimana dei Nobel",
+          "testo": "È iniziato oggi a Stoccolma il Nobel Week Lights, festival gratuito che porta 19 installazioni luminose nelle strade e nelle piazze della città. Le opere, realizzate da artisti e designer internazionali, si ispirano alla scienza, alla letteratura e alla pace, celebrando anche i 125 anni dalla nascita del Premio Nobel. L'iniziativa proseguirà fino al 13 dicembre e vuole rendere l'arte accessibile a tutti.",
+          "fonte": {
+            "nome": "Euronews",
+            "url": "https://www.euronews.com/video/2026/12/05/sweden-nobel-week-lights-festival-transforms-stockholm-with-19-installations"
+          }
         },
         {
           "categoria": "Persone",
-          "titolo": "Un gesto generoso crea un effetto che va molto lontano",
-          "testo": "Chiudi l’edizione con una storia che lasci spazio alla meraviglia, ma resti sempre ben documentata.",
-          "fonte": { "nome": "Fonte della notizia", "url": "https://example.com" }
+          "titolo": "Vietnam, un uomo salva un motociclista dai binari pochi istanti prima del passaggio del treno",
+          "testo": "A Da Nang, in Vietnam, un uomo di 59 anni ha soccorso un motociclista privo di sensi rimasto sui binari ferroviari dopo un incidente. Il soccorritore, Than Nhon, ha trascinato l'uomo fuori dalla traiettoria del treno in arrivo. Il motociclista è stato successivamente ricoverato in ospedale con alcune costole fratturate. Il gesto coraggioso ha ricevuto il riconoscimento delle autorità locali, che hanno conferito all'uomo un attestato al merito e proposto una medaglia nazionale al coraggio.",
+          "fonte": {
+            "nome": "Euronews",
+            "url": "https://www.euronews.com/video/2026/12/04/footage-shows-man-pulling-unconscious-biker-off-tracks-seconds-before-train"
+          }
+        },
+        {
+          "categoria": "Tecnologia",
+          "titolo": "Google e Mozilla preparano l'abbandono di uno standard crittografico dopo un avvertimento dell'NSA",
+          "testo": "Google e Mozilla hanno annunciato l'intenzione di abbandonare progressivamente un diffuso standard di crittografia basato sulle curve ellittiche. La decisione segue un avvertimento dell'Agenzia per la sicurezza nazionale statunitense (NSA) sui possibili rischi derivanti da nuove scoperte legate all'intelligenza artificiale. Il cambiamento punta a rafforzare la sicurezza delle comunicazioni online e la protezione dei dati degli utenti.",
+          "fonte": {
+            "nome": "Reuters – Investing.com",
+            "url": "https://www.investing.com/news/stock-market-news/google-mozilla-move-to-ditch-widely-used-cryptographic-standard-after-nsa-warning-5068358"
+          }
         }
       ]
     }
