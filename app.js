@@ -87,3 +87,11 @@ elements.archiveButton.addEventListener("click", () => openArchive(elements.arch
 elements.closeArchive.addEventListener("click", () => openArchive(false));
 elements.year.textContent = new Date().getFullYear();
 loadEditions();
+
+if ("serviceWorker" in navigator) {
+  window.addEventListener("load", () => {
+    navigator.serviceWorker.register("./sw.js").catch((error) => {
+      console.error("Impossibile attivare la modalità offline", error);
+    });
+  });
+}
