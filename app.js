@@ -95,3 +95,33 @@ if ("serviceWorker" in navigator) {
     });
   });
 }
+
+
+let deferredPrompt;
+
+const installButton = document.querySelector("#install-button");
+
+window.addEventListener("beforeinstallprompt", (event) => {
+  event.preventDefault();
+
+  deferredPrompt = event;
+  installButton.hidden = false;
+});
+
+installButton.addEventListener("click", async () => {
+  if (!deferredPrompt) return;
+
+  deferredPrompt.prompt();
+
+  const choice = await deferredPrompt.userChoice;
+
+  if (choice.outcome === "accepted") {
+    installButton.hidden = true;
+  }
+
+  deferredPrompt = null;
+});
+
+window.addEventListener("appinstalled", () => {
+  installButton.hidden = true;
+});
